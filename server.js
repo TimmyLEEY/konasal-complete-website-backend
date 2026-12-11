@@ -19,6 +19,7 @@ const allowedOrigins = [
   'http://localhost:3000',                       // local frontend
   'https://konasalinsurance.netlify.app',
   'https://www.konasallp.com',
+  "https://konasal-web.netlify.app/",
   'https://konasallp.com'       // deployed frontend
 ];
 
